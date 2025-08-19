@@ -1,0 +1,94 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    width: 720px;
+    margin: auto;
+    text-align: center;
+    color: black;
+}
+
+.hero {
+    background-image: url(/images/torshov.jpg);
+    background-size: cover;
+    height: 343px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0px;
+}
+
+h1, h2 {
+    color: #F1FAEE;
+    text-shadow: 0 0 1px black;
+    border-radius: 10px;
+    padding: 5px 10px;
+    margin: 0 150px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+#hero-visit {
+    margin-top: 100px;
+    background-color: #1D3557;
+}
+
+#hero-blurb {
+    margin-top: 10px;
+    background-color: #457B9D;
+}
+
+.activities {
+    background-color: #F1FAEE;
+    height: 378px;
+    padding: 20px 0px;
+}
+
+.activities-img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+.activities-img:hover {
+    opacity: 0.5;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.activities-blurb {
+    text-align: center;
+    padding: 40px;
+}
+
+#activities-sub {
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+#guide-card {
+    width: 400px;
+    background-color: #A8DADC;
+    border-bottom: 8px solid #1D3557;
+    border-radius: 10px;
+    margin: 50px auto;
+    padding: 30px 15px;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+#guide-per {
+    width: 180px;
+    border-radius: 10px;
+    padding-right: 10px;
+}
